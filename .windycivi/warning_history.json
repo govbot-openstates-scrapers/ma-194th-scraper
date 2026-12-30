@@ -1,0 +1,14 @@
+{
+  "2026-12-30": {
+    "warning_count": 215,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "06:08:05 WARNING openstates: Server Error on https://malegislature.gov/api/GeneralCourts/194/Documents/HD903",
+      "06:08:05 WARNING openstates: Server Error on https://malegislature.gov/api/GeneralCourts/194/Documents/HD999",
+      "06:08:10 WARNING openstates: Server Error on https://malegislature.gov/api/GeneralCourts/194/Documents/HD305"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
+  }
+}
